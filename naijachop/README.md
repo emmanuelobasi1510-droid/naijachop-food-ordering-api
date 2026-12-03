@@ -4,7 +4,7 @@ NaijaChop uses FastAPI and Pydantic to manage meals and customer orders. Data is
 
 ## Run locally
 
-Use Python 3.11 or later. With a virtual environment active, run these commands from the repository directory.
+Use Python 3.11 or later. With a virtual environment active, run these commands from the `naijachop/` directory.
 
 ```console
 python -m pip install -r requirements.txt
